@@ -28,3 +28,8 @@ Estos ejemplos NO se han añadido al catálogo real. El repositorio contiene cat
 La contraseña solicitada se utiliza únicamente para mostrar u ocultar la interfaz del área de equipo. No protege el código fuente ni los recursos públicos y un visitante técnico puede saltársela. **No utilizar esta web para almacenar información confidencial, datos personales, antecedentes de estudiantes, protocolos reservados ni material administrativo sensible.** Usar servicios con autenticación real y acceso individual para esos casos.
 
 Se recomienda confirmar con dirección la publicación y los canales oficiales de contacto antes de difundir la dirección.
+
+
+## Logos institucionales
+
+La portada y el encabezado usan los logos entregados por el usuario para Convivencia Educativa del Colegio El Roble.
