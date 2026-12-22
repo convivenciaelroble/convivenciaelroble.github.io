@@ -1,0 +1,5 @@
+1. Subir assets/catalogo.js reemplazando el existente.
+2. Subir recursos/calendario/Calendario_El_Roble_2027.pdf conservando la ruta.
+3. Para mostrar un enlace directo al PDF en el sitio, añadir este HTML dentro de la sección Calendario, después de su introducción:
+<p class="calendar-pdf-link"><a href="recursos/calendario/Calendario_El_Roble_2027.pdf" target="_blank" rel="noopener noreferrer">📄 Ver calendario completo en PDF</a></p>
+Nota: los eventos se transcribieron del PDF entregado; se conservaron las fechas y descripciones de origen. Las actividades de varios días se expandieron a cada fecha.
